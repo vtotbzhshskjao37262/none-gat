@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لكِ ❤️</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+
+  body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+    overflow:hidden;
+  }
+
+  .card{
+    position:relative;
+    padding:25px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius:20px;
+    text-align:right;
+    direction:rtl;
+    width:90%;
+    max-width:600px;
+    color:white;
+    box-shadow:0 0 30px rgba(255,0,150,0.4);
+    animation:fadeIn 1.2s ease forwards;
+  }
+
+  .card p{
+    font-size:1rem;
+    line-height:1.7;
+  }
+
+  .card p span{
+    display:block;
+    margin-bottom:10px;
+  }
+
+  @keyframes fadeIn{
+    0%{opacity:0; transform:scale(0.9);}
+    100%{opacity:1; transform:scale(1);}
+  }
+
+  .emoji{
+    position:absolute;
+    animation:floatUp linear infinite;
+    opacity:0.8;
+  }
+
+  @keyframes floatUp{
+    from{transform:translateY(100vh);}
+    to{transform:translateY(-10vh);}
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+<p>
+<span>❤️ حبيبتي…</span>
+
+<span>أنا عارف إني الفترة اللي فاتت كنت بعيد، ومشغول، ومقصّر معاك بشكل ما تستحقيه أبدًا… وأنا صادق لما أقولك إني ندمان على كل لحظة خليتك تحسي فيها إنك مو مهمة أو إني ما اهتميت 💔</span>
+
+<span>أنا ما كنت أقصد أبدًا أوجعك أو أخليك تفكري إني تغيرت… بالعكس، مشاعري لك كبرت أكثر، بس كنت غارق في ضغوط وتعب خلاني أغلط في أهم شيء عندي… أنتِ 🤍</span>
+
+<span>أنتِ مو مجرد شخص في حياتي… أنتِ راحتي، أماني، الشيء الوحيد اللي لما أفكر فيه أحس إني بخير مهما كان يومي سيء 🫶</span>
+
+<span>أنا أحبك بطريقة صعب أوصفها… أحبك لأنك أنتِ، بكل تفاصيلك، بابتسامتك، بزعلِك، حتى بطريقتك لما تغاري أو تعاتبي 😔❤️</span>
+
+<span>وأبغى أكون صريح معاك… أنا أبيك لي… أبيك تكوني معي، جنبي، في حياتي، في كل لحظة أعيشها 💞</span>
+
+<span>مو تملك… لكن من كثر ما أحبك، أتمنى أكون الشخص الوحيد اللي بقلبك مثل ما أنتِ الشيء الوحيد اللي بقلبي 🥺</span>
+
+<span>أنا أعتذر… وأعتذر كثير… مو بس بالكلام، لكن بوعد حقيقي إني أرجع أعطيك الاهتمام والحب اللي تستحقيه، وأكثر 💯❤️</span>
+
+<span>وأثبت لك إنك أهم من أي شيء ثاني في حياتي… مهما كانت الظروف أو الضغط</span>
+
+<span>بس لا تتركيني بسبب فترة كنت فيها ضعيف… خليني أصلح، وخليني أرجع لك بالشخص اللي تحبيه وتستاهليه 🌹</span>
+
+<span>أنا أحبك… أكثر مما تتخيلي… وأكثر مما أقدر أشرح 💖✨</span>
+</p>
+</div>
+
+<script>
+const emojis=["🎈","❤️","💞","✨","🎉"];
+for(let i=0;i<35;i++){
+  let span=document.createElement("span");
+  span.classList.add("emoji");
+  span.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+  span.style.left=Math.random()*100+"vw";
+  span.style.animationDuration=(5+Math.random()*5)+"s";
+  span.style.fontSize=(18+Math.random()*28)+"px";
+  document.body.appendChild(span);
+}
+</script>
+
+</body>
+</html>
